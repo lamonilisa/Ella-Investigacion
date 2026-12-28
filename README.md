@@ -1,28 +1,55 @@
-# ELLA Sports Foundation Participation Analysis
+# Latina Girls in Sports: Quantitative Research on Participation, Cultural Beliefs, and Perceived Barriers
 
-## Overview
-This project analyzes community participation patterns in youth sports programs to identify barriers to engagement and opportunities for increased involvement.
+## Project Overview
 
-The analysis was conducted during my research internship with ELLA Sports Foundation.
+This quantitative research study, conducted in collaboration with the ELLA Sports Foundation, examined adult attitudes and beliefs surrounding Latina girls' participation in sports.
 
-## Research Question
-What factors influence participation in youth sports programs within underserved communities?
+The study investigated how cultural, economic, and societal beliefs relate to support for girls' participation in athletics. Using an online survey of 319 adult respondents, the research explored perceptions of gender roles, collectivism, affordability, parental involvement, and overnight travel.
 
-## Methods
-- Needs assessment surveys
-- Descriptive statistical analysis
-- Participation trend analysis
-- Stakeholder feedback
+The objective was to identify perceived barriers and understand which beliefs were associated with support for Latina girls participating in sports.
 
-## Tools Used
-SPSS
-Excel
-Python (if applicable)
+## Research Questions
 
-## Key Insights
-- Transportation barriers reduced participation rates
-- Weekend programs had higher attendance
-- Community outreach improved enrollment in certain programs
+- What cultural, economic, and societal beliefs are associated with support for girls' participation in sports?
+- How do attitudes surrounding family, gender expectations, cost, and parental involvement relate to support?
+- Which beliefs significantly predict support for girls' participation when considered alongside other measured beliefs?
 
-## Impact
-Findings were presented to ELLA leadership to support program strategy improvements and community engagement initiatives.
+## Dataset and Sample
+
+- Participants: 319 adults.
+- Recruitment: Personal networks and online platforms, including Instagram and Reddit.
+- Survey format: Online questionnaire.
+- Measurement: Five-point Likert-scale items and a hypothetical parent role-play scenario.
+- Primary constructs: Cultural beliefs, economic beliefs, and societal beliefs.
+
+## Analytical Methods
+
+- Descriptive statistics: Means, standard deviations, and response distributions.
+- Correlation analysis: Relationships between measured beliefs and support for girls' participation.
+- Multiple regression: Evaluation of beliefs associated with support when controlling for other measured variables.
+
+## Key Findings
+
+- Respondents expressed strong overall support for girls' sports participation (M = 4.65, SD = 0.59).
+- The belief that sports are time-consuming was positively associated with support in the regression model.
+- Concern about overnight travel was negatively associated with support.
+- The full regression model explained approximately 15.5% of the variation in support scores (R² = .155).
+
+## Research Implications
+
+The findings highlight the importance of examining practical considerations, family involvement, and safety perceptions when developing initiatives to encourage girls' participation in sports.
+
+The research recommended considering stronger travel safety policies, parental involvement, and community-based fundraising opportunities.
+
+## Limitations
+
+- Participants were recruited through convenience-based online and personal networks.
+- The sample consisted of adults rather than Latina girls themselves.
+- The survey was administered in English.
+- Self-reported attitudes do not necessarily reflect actual enrollment or participation behavior.
+- The study's findings should not be generalized to all Latina communities.
+
+## Researcher
+
+Monique Evans  
+M.S. Research Psychology & Data Analytics
