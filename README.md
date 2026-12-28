@@ -53,3 +53,30 @@ The research recommended considering stronger travel safety policies, parental i
 
 Monique Evans  
 M.S. Research Psychology & Data Analytics
+
+
+## Data Visualizations & Statistical Findings
+
+### 1. Support for Girls' Participation in Sports
+
+![Support for Girls' Participation](01_support_response_distribution.png)
+
+Among 319 respondents, 98.4% expressed support for girls' participation in sports. The average support score was 4.65 out of 5 (SD = 0.59).
+
+### 2. Correlation Analysis
+
+![Correlation Heatmap](02_belief_correlation_heatmap.png)
+
+Pearson correlation analysis was used to examine relationships between support and the measured cultural, economic, and societal beliefs.
+
+### 3. Multiple Regression Analysis
+
+![Regression Findings](03_regression_coefficients.png)
+
+The regression model examined associations between the belief variables and support for girls' participation.
+
+- Time-consuming beliefs were positively associated with support (p < .001).
+- Overnight travel concerns were negatively associated with support (p = .039).
+- Expense concerns did not meet the conventional significance threshold (p = .061).
+
+These findings represent associations, not causal relationships.
